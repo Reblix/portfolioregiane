@@ -1,14 +1,15 @@
 // ===== Contatos: preencha aqui (deixe "" para esconder) =====
 const CONTATO = {
-  whatsapp: "", // só números com DDI e DDD, ex.: "5594999999999"
-  email: "",    // ex.: "nome@email.com"
+  whatsapp: "559491641654", // só números com DDI e DDD
+  telefone: "(94) 9164-1654",
+  email: "oliveirasantosregiane1997@gmail.com",
   linkedin: "", // URL completa, ex.: "https://www.linkedin.com/in/seu-perfil"
 };
 
 // Monta os botões de contato
 const lista = document.getElementById("lista-contatos");
 const itens = [
-  CONTATO.whatsapp && { href: `https://wa.me/${CONTATO.whatsapp}`, texto: "WhatsApp" },
+  CONTATO.whatsapp && { href: `https://wa.me/${CONTATO.whatsapp}`, texto: `WhatsApp ${CONTATO.telefone || ""}`.trim() },
   CONTATO.email && { href: `mailto:${CONTATO.email}`, texto: CONTATO.email },
   CONTATO.linkedin && { href: CONTATO.linkedin, texto: "LinkedIn" },
 ].filter(Boolean);
